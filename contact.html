@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Contact Us</title>
+</head>
+<body>
+    <header>
+        <h1>Contact North Star Bakery</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>We Would Love to Hear From You!</h2>
+            <p>Whether you are planning a special celebration, placing a pre-order, or simply have a question, our team is happy to help.</p>
+        </section>
+
+        <section>
+            <h2>Pre-Order and Inquiry Form</h2>
+
+            <form method="post">
+                <fieldset>
+                    <legend>Customer Information</legend>
+
+                    <p>
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Request Information</legend>
+
+                    <p>
+                        <label for="request">Request Type:</label>
+                        <select id="request" name="request" required>
+                            <option value="">Select a request type</option>
+                            <option value="preorder">Pre-Order</option>
+                            <option value="question">General Question</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="pickup">Preferred Pickup Date (if ordering):</label>
+                        <input type="date" id="pickup" name="pickup">
+                    </p>
+
+                    <p>
+                        <label for="details">Item Details or Question:</label>
+                        <textarea id="details" name="details" rows="5" required></textarea>
+                    </p>
+
+                    <p>
+                        <label for="allergies">Allergy Notes (if applicable):</label>
+                        <textarea id="allergies" name="allergies" rows="3"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit Request</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Our Location</h2>
+            <p>123 Main Street, Downtown</p>
+        </section>
+
+        <section>
+            <h2>Hours of Operation</h2>
+            <p>Monday - Saturday: 7 AM - 5 PM</p>
+            <p>Sunday: Closed</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>North Star Bakery | Freshly Baked with Love</p>
+    </footer>
+</body>
+</html>
