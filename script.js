@@ -1,5 +1,5 @@
 const categoryFilter = document.getElementById("category-filter");
-const products = document.querySelectorAll("[data-category]");
+const products = Array.from(document.querySelectorAll("[data-category]"));
 
 function filterProducts() {
     const selectedCategory = categoryFilter.value;
