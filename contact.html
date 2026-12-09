@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery | Contact Us</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -28,18 +29,20 @@
         <section>
             <h2>Pre-Order and Inquiry Form</h2>
 
-            <form method="post">
+            <form id="contact-form" method="post" novalidate>
                 <fieldset>
                     <legend>Customer Information</legend>
 
                     <p>
                         <label for="name">Full Name:</label>
                         <input type="text" id="name" name="name" required>
+                        <span id="name-error" class="error-message"></span>
                     </p>
 
                     <p>
                         <label for="email">Email Address:</label>
                         <input type="email" id="email" name="email" required>
+                        <span id="email-error" class="error-message"></span>
                     </p>
                 </fieldset>
 
@@ -53,16 +56,19 @@
                             <option value="preorder">Pre-Order</option>
                             <option value="question">General Question</option>
                         </select>
+                        <span id="request-error" class="error-message"></span>
                     </p>
 
                     <p>
                         <label for="pickup">Preferred Pickup Date (if ordering):</label>
                         <input type="date" id="pickup" name="pickup">
+                        <span id="pickup-error" class="error-message"></span>
                     </p>
 
                     <p>
                         <label for="details">Item Details or Question:</label>
                         <textarea id="details" name="details" rows="5" required></textarea>
+                        <span id="details-error" class="error-message"></span>
                     </p>
 
                     <p>
@@ -74,6 +80,7 @@
                 <p>
                     <button type="submit">Submit Request</button>
                 </p>
+                <p id="form-message" role="status"></p>
             </form>
         </section>
 

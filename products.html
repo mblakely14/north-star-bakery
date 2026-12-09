@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery | Products</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -20,33 +21,47 @@
     </header>
 
     <main>
-        <img src="media/bakery-bread.png" alt="Freshly baked artisan bread from North Star Bakery" width="400">
-        <figure>
+        <label for="category-filter">Filter Products:</label>
+<select id="category-filter">
+    <option value="all">All Products</option>
+    <option value="bread">Breads</option>
+    <option value="pastries">Pastries</option>
+    <option value="cakes">Custom Cakes</option>
+</select>
+        <img  data-category="bread" src="media/bakery-bread.png" alt="Freshly baked artisan bread from North Star Bakery" width="400">
+        <figure data-category="bread">
     <img src="media/bakery-signature-loaf.png" alt="North Star Bakery signature loaf of bread" width="400">
     <figcaption>Our Signature Loaf, handcrafted and baked fresh with love.</figcaption>
 </figure>
-        <section>
+        <section data-category="bread">
             <h2>Freshly Baked Breads</h2>
             <p>Our handmade breads are baked fresh and are perfect for family meals, sandwiches, or enjoying on their own.</p>
-            <p>Price range: $5 - $12</p>
+            <p>Price range: $5 - $12</p><button type="button" class="favorite-btn" data-product="Freshly Baked Breads">Add to Favorites</button>
         </section>
 
-        <section>
+        <section data-category="pastries">
             <h2>Delicious Pastries</h2>
             <p>Enjoy our selection of croissants, muffins, cinnamon rolls, and other sweet treats.</p>
-            <p>Price range: $3 - $7</p>
+            <p>Price range: $3 - $7</p><button type="button" class="favorite-btn" data-product="Delicious Pastries">Add to Favorites</button>
         </section>
 
-        <section>
+        <section data-category="cakes">
             <h2>Custom Cakes</h2>
             <p>Celebrate birthdays, weddings, and special occasions with a custom cake made just for you.</p>
-            <p>Price range: $30 - $100</p>
+            <p>Price range: $30 - $100</p><button type="button" class="favorite-btn" data-product="Custom Cakes">Add to Favorites</button>
         </section>
 
-        <section>
+        <section data-category="bread">
             <h2>Our Signature Loaf</h2>
             <p>Our Signature Loaf is a customer favorite, featuring a golden crust and a soft, delicious center.</p>
+        <button type="button" class="favorite-btn" data-product="Our Signature Loaf">Add to Favorites</button>
         </section>
+
+    <section>
+    <h2>My Favorites</h2>
+    <p id="favorites-message">No favorites saved yet.</p>
+    <ul id="favorites-list"></ul>
+</section>
 
         <section>
             <h2>Place a Pre-Order</h2>

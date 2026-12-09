@@ -147,3 +147,16 @@ footer a {
         padding: 35px;
     }
 }
+/* Contact form validation */
+.error-message {
+    color: #b22222;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 5px;
+}
+
+#form-message {
+    color: #216e39;
+    font-weight: bold;
+    margin-top: 15px;
+}
